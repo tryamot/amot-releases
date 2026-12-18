@@ -1,0 +1,54 @@
+# Novidades do Amot
+
+## 0.1.1 — 18 de dezembro de 2026
+
+### Atenção antes de atualizar
+- **O World passa a guardar só o estado atual.** Na primeira vez que você abrir um World com a 0.1.1, o Amot apaga o histórico de alterações dele. Notas, terminais, zonas, correntes, posições e tarefas continuam como estavam.
+- **Essa conversão não tem volta.** Um World aberto na 0.1.1 não abre mais na 0.1.0. Se quiser poder voltar, copie antes o arquivo `.amot\world.db` da pasta do World, com o Amot fechado.
+- **Todos precisam atualizar.** Quem tentar entrar num World da 0.1.1 com a versão antiga vê a mensagem "Este World está numa versão mais nova do Amot. Atualize o app para entrar."
+
+### World sempre no ar
+- O World pode continuar no ar com o Amot fechado: ligue "Manter este World no ar com o Amot fechado". Ao abrir o Amot de novo, ele se reconecta ao World que já está rodando.
+- A conexão com o World agora é criptografada (TLS), com o certificado do próprio World.
+- Cada World tem um dono. O dono, ou um administrador, convida pessoas, vê quem participa e remove participantes.
+- Convidados voltam ao World pela lista de recentes, sem precisar de um novo convite.
+- Ao criar um World, o Amot pergunta onde ele fica. "Nos servidores do Amot" aparece como "Em breve".
+
+### Lista de Worlds
+- Cada World da lista tem um menu ⋮ com Entrar, Alterar apelido, Favoritar e Excluir.
+- O apelido fica só no seu computador.
+- Excluir pede confirmação e só tira o World da lista: nada dentro dele é apagado.
+
+### Equipe de agentes
+- O Techlead edita as notas que estão no contexto dele com `amot note edit`.
+- O Techlead também organiza o canvas com `amot canvas`: move, redimensiona, renomeia, remove, muda a cor e liga ou desliga correntes entre os componentes do contexto dele. Ao mover uma zona, o que está dentro vai junto.
+- O Techlead só mexe no que está no contexto dele, nunca no terminal de outra pessoa.
+- As alterações da equipe chegam ao World na hora. Antes, com muitos agentes trabalhando juntos, algumas ficavam esperando na fila.
+- Responder a uma tarefa que já foi encerrada agora diz como ela terminou (respondida, cancelada ou com falha), em vez de só dizer que ela não está aberta.
+
+### Notas
+- A nota é salva logo que você para de digitar. O terminal já lê o texto novo na consulta seguinte, sem precisar clicar fora da nota.
+
+### Privacidade
+- O World não guarda mais quem fez o quê nem quando. Saíram o painel "Atividade recente", a "última atividade" de cada pessoa e o registro de quem digitou num terminal. Cada membro cuida dos próprios atos.
+
+### Desempenho
+- O canvas só é redesenhado quando algo muda, e os terminais só refazem as linhas quando a tela muda. O Amot fica mais leve parado.
+- Salvar uma alteração não fica mais lento com o tempo de uso do World, e o arquivo do World não cresce mais a cada alteração.
+
+### Correções
+- Redimensionar um card pelos cantos de cima ou da esquerda volta a mover essas bordas.
+- No painel Acessos, os botões Revogar e Administrar ficam sempre na borda direita.
+- O login pelo navegador não cai mais quando o navegador abre uma conexão e não a usa.
+- A aba "Criar conta" do login volta a mostrar os campos.
+
+## 0.1.0 — 16 de dezembro de 2026
+
+Primeira versão pública, para Windows e Linux.
+
+- Card Web: mostra um site ao vivo dentro do canvas. O site não muda com o zoom do canvas: só redimensionar o card muda o layout. A rolagem tem a mesma velocidade do Chrome.
+- Zoom do canvas pela roda do mouse, em passos de 10%.
+- Copiar e colar funcionam no convite, no terminal e nos campos.
+- Tela de login no navegador, em português, com aviso de que a janela pode ser fechada depois de entrar.
+- Pacote para Linux (x86_64), instalado só para o seu usuário, sem root.
+- Instalador para Windows, só para o seu usuário, sem administrador, com o Chromium do card Web e as skills dos agentes.
