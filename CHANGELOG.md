@@ -1,5 +1,13 @@
 # Novidades do Amot
 
+## 0.1.2 — 18 de dezembro de 2026
+
+### Verificar atualizações
+- No pé da barra lateral da tela inicial, o Amot agora procura uma versão nova ao abrir. Quando há uma, aparece o aviso "Amot X disponível" com o botão **Baixar atualização**, que abre a página de download.
+- Sem versão nova, a linha **Verificar atualizações** mostra se você está em dia e deixa verificar de novo na hora.
+- Por enquanto o Amot só avisa: você baixa e instala a versão nova.
+- Para desligar a verificação ao abrir, defina a variável de ambiente `AMOT_NO_UPDATE_CHECK`.
+
 ## 0.1.1 — 18 de dezembro de 2026
 
 ### Atenção antes de atualizar
