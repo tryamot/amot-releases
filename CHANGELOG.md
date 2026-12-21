@@ -1,5 +1,12 @@
 # Novidades do Amot
 
+## 0.1.4 — 21 de dezembro de 2026
+
+Esta versão não muda nada no uso do Amot. Ela existe para a **atualização automática**: quem está na 0.1.3 vê **Atualizar e reiniciar** na barra lateral da tela inicial e chega aqui com um clique.
+
+### Atenção
+- Os instaladores do Windows ainda **não têm assinatura de código**, então o Windows pode mostrar "Editor desconhecido" ao baixar e instalar pelo navegador. A atualização pelo botão do app não mostra esse aviso.
+
 ## 0.1.3 — 21 de dezembro de 2026
 
 ### Atualização automática
