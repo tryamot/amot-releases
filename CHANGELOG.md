@@ -1,5 +1,18 @@
 # Novidades do Amot
 
+## 0.1.3 — 21 de dezembro de 2026
+
+### Atualização automática
+- Quando há uma versão nova, a barra lateral da tela inicial mostra **Atualizar e reiniciar**. Um clique baixa a atualização, mostra o progresso, fecha o Amot, troca os programas e abre o Amot de novo, sem navegador e sem assistente de instalação.
+- A atualização só é aceita se vier assinada pelo Amot: o app confere a assinatura e o SHA-256 de cada arquivo antes de instalar, e nunca troca por uma versão mais antiga.
+- Quando o navegador do card Web não mudou, o Amot baixa só o pacote leve (cerca de 73 MB, em vez de 210 MB).
+- Se algo falhar, o Amot antigo continua funcionando e a tela diz o que houve. O registro da atualização fica em `%LOCALAPPDATA%\Amot\updates\update.log`.
+- Se um World estiver mantido no ar com o Amot fechado, o Amot espera: pare o World pelo painel dele e clique em "Tentar de novo".
+
+### Atenção
+- **Quem está na 0.1.2 ou antes precisa instalar a 0.1.3 à mão, uma vez.** As próximas versões chegam pelo botão.
+- A atualização automática é só para o **Windows** por enquanto. No Linux, o botão abre a página de download.
+
 ## 0.1.2 — 18 de dezembro de 2026
 
 ### Verificar atualizações
