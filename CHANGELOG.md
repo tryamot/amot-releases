@@ -1,5 +1,27 @@
 # Novidades do Amot
 
+## 0.1.6 — 22 de dezembro de 2026
+
+### Card Web: mais controle para os terminais
+- `amot web WEB-1 screenshot` ganhou opções: `--scroll`, `--delay`, `--wait-for`, `--full-page`, `--width` e `--zoom`. A imagem sai no tamanho do card, qualquer que seja o zoom do canvas.
+- `amot web WEB-1 scroll` rola a página até uma posição em pixels ou até um elemento.
+- Um card Web que um terminal consulta passa a ser desenhado fora da tela, escondido mas vivo, e o `amot` tenta de novo enquanto a página sobe.
+- `amot team web [endereço]`: um Techlead cria um card Web ao lado dele, já acorrentado a ele.
+
+### Techleads e diagnóstico
+- `amot team doctor` mostra o estado da comunicação entre os terminais e o app: versão, tempo ligado, fila de pedidos e prazos. Um pedido que expira agora diz quanto esperou e se a janela parou de responder.
+- As mensagens de erro ficaram mais claras: pedir tarefa a outro Techlead ou acorrentar um terminal de fora do time aponta para `amot team say`. Quando o `amot` de um terminal é de outra versão que o app, o erro avisa.
+- `amot team whoami` lista os comandos do papel do terminal.
+
+### Correções
+- **Janela minimizada ou escondida:** o app agora continua respondendo aos terminais e entregando as mensagens digitadas, em vez de deixar tudo expirar até a janela voltar.
+- Na aba de skills, a lista de nomes (`amot`, `amot-context`, `amot-notes`, `amot-team`, `amot-techlead`, `amot-web`) não passa mais por cima do botão **Instalar em todos**. A lista agora fica numa linha própria, abaixo do botão, e quebra quando é longa.
+- Na aba de skills, a lista de nomes (`amot`, `amot-context`, `amot-notes`, `amot-team`, `amot-techlead`, `amot-web`) não passa mais por cima do botão **Instalar em todos**. A lista agora fica numa linha própria, abaixo do botão, e quebra quando é longa.
+
+### Atenção
+- Os instaladores do Windows ainda **não têm assinatura de código**, então o Windows pode mostrar "Editor desconhecido" ao baixar e instalar pelo navegador. A atualização pelo botão do app não mostra esse aviso.
+- Quem está na 0.1.3 ou mais nova chega aqui com **Atualizar e reiniciar**.
+
 ## 0.1.5 — 21 de dezembro de 2026
 
 ### Card Web: os olhos dos terminais
