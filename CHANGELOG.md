@@ -1,5 +1,32 @@
 # Novidades do Amot
 
+## 0.1.8 — 22 de dezembro de 2026
+
+### Arquivos no canvas
+- **Card de arquivo (`DOC`):** arraste um arquivo do Explorer para o canvas, ou cole uma imagem com Ctrl+V (com nada em foco), e nasce um card por arquivo. O Amot guarda uma cópia só de leitura na pasta do World (até 50 MB); o arquivo original nunca é tocado.
+- O card mostra imagens (com zoom) e textos. PDFs e outros tipos aparecem como um cartão com **Abrir no programa padrão** (desligado para executáveis).
+- Os terminais leem o arquivo com `amot file DOC-1 info|path|text`, com a nova skill `amot-file`.
+- Ainda não funciona: Ctrl+V de arquivos copiados no Explorer, e trazer arquivos para um World de outra pessoa.
+
+### Canvas
+- O cartão flutuante "<nome> workspace" não aparece mais no canvas.
+- A barra de cima agora lista **Note** antes de **Terminal**.
+- As **bolinhas** e as **linhas** do fundo do canvas ficaram mais fortes: antes quase não dava para vê-las.
+
+### Techleads
+- A corrente amarela acende em qualquer uso real de um card ligado (ver o contexto, pedir tarefa, `peek`, editar nota, usar o card Web, responder), não só nas mensagens entre Techleads.
+- Os avisos de resposta e de terminal parado chegam ao Techlead juntos, um por linha, e já com Enter, em vez de ficarem digitados sem enviar.
+
+### Conta
+- As senhas das contas locais passam a usar Argon2id, com sal por conta. Contas antigas migram no próximo login.
+
+### Correções
+- **Atualizar e reiniciar** baixa a última release, não a que tinha sido oferecida antes.
+
+### Atenção
+- Os instaladores do Windows ainda **não têm assinatura de código**, então o Windows pode mostrar "Editor desconhecido" ao baixar e instalar pelo navegador. A atualização pelo botão do app não mostra esse aviso.
+- Quem está na 0.1.3 ou mais nova chega aqui com **Atualizar e reiniciar**.
+
 ## 0.1.7 — 22 de dezembro de 2026
 
 ### Techleads
