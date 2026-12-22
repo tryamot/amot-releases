@@ -1,5 +1,14 @@
 # Novidades do Amot
 
+## 0.1.7 — 22 de dezembro de 2026
+
+### Techleads
+- **Aviso de subterminal parado:** quando um subterminal fica 2 minutos sem escrever com uma tarefa sua aberta, o Techlead que a mandou recebe uma linha no próprio terminal: "TERM-3 está parado há 2 min com MSG-50 aberta", com os comandos para ver a tela (`amot team peek TERM-3`) e para desistir da tarefa (`amot team cancel MSG-50`). O aviso vem uma vez por silêncio e não aparece enquanto o Techlead espera a tarefa com `amot team wait`. Só vale para terminais deste computador.
+
+### Atenção
+- Os instaladores do Windows ainda **não têm assinatura de código**, então o Windows pode mostrar "Editor desconhecido" ao baixar e instalar pelo navegador. A atualização pelo botão do app não mostra esse aviso.
+- Quem está na 0.1.3 ou mais nova chega aqui com **Atualizar e reiniciar**.
+
 ## 0.1.6 — 22 de dezembro de 2026
 
 ### Card Web: mais controle para os terminais
