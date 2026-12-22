@@ -1,5 +1,26 @@
 # Novidades do Amot
 
+## 0.1.5 — 21 de dezembro de 2026
+
+### Card Web: os olhos dos terminais
+- Os terminais do Amot agora conseguem ver o que o card Web mostra, com o comando `amot web`: `status`, `open <endereço>`, `reload`, `screenshot` (salva uma imagem e devolve o caminho), `text` (título e texto visível) e `console` (erros e avisos da página).
+- `amot web WEB-1 serve ./dist` publica uma pasta de build no card, só no seu computador (`127.0.0.1`). Serve para o agente conferir o resultado de uma compilação sem subir um servidor.
+- O texto e o console da página chegam marcados como **não confiáveis**, porque uma página pode tentar dar ordens ao agente.
+- Só leitura e navegação: o terminal não clica, não digita e não roda scripts na página.
+
+### Techleads
+- **`amot team say`**: um terminal Techlead fala direto com outro Techlead do mesmo computador, sem fila. A corrente entre eles fica amarela por alguns segundos.
+- **`amot team peek TERM-N`**: o Techlead lê o que um subterminal mostra na tela agora, para saber se ele está trabalhando ou parado.
+- **`amot team ask --key`**: repetir um pedido com a mesma chave não cria tarefas duplicadas. Se a resposta demora, o `amot` tenta de novo sozinho.
+- Uma tarefa que ficou "entregue" quando o Amot foi fechado agora termina como falha, com o motivo, e a fila deixa de ficar presa atrás dela.
+
+### Atualização
+- O Amot passa a procurar versão nova também a cada visita à tela inicial e a cada 30 minutos com o app aberto. Erros dessa verificação automática são ignorados em silêncio.
+
+### Atenção
+- Os instaladores do Windows ainda **não têm assinatura de código**, então o Windows pode mostrar "Editor desconhecido" ao baixar e instalar pelo navegador. A atualização pelo botão do app não mostra esse aviso.
+- Quem está na 0.1.3 ou na 0.1.4 chega aqui com **Atualizar e reiniciar**. Quem ainda está na 0.1.2 ou antes precisa instalar à mão, uma vez.
+
 ## 0.1.4 — 21 de dezembro de 2026
 
 Esta versão não muda nada no uso do Amot. Ela existe para a **atualização automática**: quem está na 0.1.3 vê **Atualizar e reiniciar** na barra lateral da tela inicial e chega aqui com um clique.
