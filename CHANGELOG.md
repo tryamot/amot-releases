@@ -1,5 +1,17 @@
 # Novidades do Amot
 
+## 0.1.9 — 22 de dezembro de 2026
+
+### Arquivos no canvas
+- **Card `DOC` com PDF:** o PDF agora aparece dentro do card, no leitor do Chromium, em vez de só o cartão com "Abrir no programa padrão".
+
+### Diagnóstico
+- `amot team doctor` agora mostra por que o World recusou uma escrita (por exemplo "database is locked"), e a mensagem de erro de uma chamada recusada traz esse motivo.
+
+### Atenção
+- Os instaladores do Windows ainda **não têm assinatura de código**, então o Windows pode mostrar "Editor desconhecido" ao baixar e instalar pelo navegador. A atualização pelo botão do app não mostra esse aviso.
+- Quem está na 0.1.3 ou mais nova chega aqui com **Atualizar e reiniciar**.
+
 ## 0.1.8 — 22 de dezembro de 2026
 
 ### Arquivos no canvas
