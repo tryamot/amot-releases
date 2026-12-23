@@ -1,5 +1,14 @@
 # Novidades do Amot
 
+## 0.1.10 — 23 de dezembro de 2026
+
+### Terminais
+- **A roda do mouse não trava mais nos Techleads:** os avisos que o Amot digita sozinho (tarefa respondida, subterminal parado, Enter) jogavam a tela de volta para o fim a cada vez. Agora quem está lendo o histórico continua onde estava.
+
+### Atenção
+- Os instaladores do Windows ainda **não têm assinatura de código**, então o Windows pode mostrar "Editor desconhecido" ao baixar e instalar pelo navegador. A atualização pelo botão do app não mostra esse aviso.
+- Quem está na 0.1.3 ou mais nova chega aqui com **Atualizar e reiniciar**.
+
 ## 0.1.9 — 22 de dezembro de 2026
 
 ### Arquivos no canvas
