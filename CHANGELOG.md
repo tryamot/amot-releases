@@ -1,5 +1,27 @@
 # Novidades do Amot
 
+## 0.2.0 — 28 de dezembro de 2026
+
+### Card Device: celulares e jogos mobile
+- **Novo card Device:** abre um emulador do Android Studio dentro do canvas, sem janela separada, ou mostra um celular ligado por USB, ao vivo. Você toca com o mouse, rola com a roda, digita no teclado, e `Esc` volta e o clique do meio vai para o início. Ao clicar no botão do card, uma janela pede o nome e o aparelho (uma lista compacta, com rolagem, para quem tem vários emuladores); os dois podem ser trocados depois, e o nome muda com duplo clique.
+- **O card é só a tela:** sem botões, encolhe para abraçar a imagem do aparelho e tem lixeira, correntes e cadeado como os outros cards. **Abrir o card liga o emulador e apagar o card desliga.** `Delete` com o card selecionado apaga, como nos outros.
+- **Fluido com placa de vídeo:** emuladores entregam a tela direto ao Amot, em quadros crus desenhados pela placa de vídeo, sem codificar vídeo e **sem baixar nada**. Nos testes foi cerca de 60% mais fluido que o vídeo H.264. Sem placa de vídeo, o emulador abre desenhando pela CPU.
+- **Celulares USB e computadores sem placa de vídeo** usam o vídeo H.264 (scrcpy). O Amot não traz decodificador: na primeira vez o card pede a sua permissão e baixa a biblioteca OpenH264 direto da Cisco (cerca de 450 KB), conferindo o arquivo antes de usar. Os avisos de licença (scrcpy, OpenH264) aparecem em "Licenças" no card.
+- **O instalador tem uma tela "Celular":** explica com um desenho para que serve o decodificador e deixa você marcar ou não o download; o desinstalador apaga o arquivo.
+- **Os terminais operam o aparelho:** `amot team device` cria o card ao lado de um Techlead e `amot device DEV-1 …` tira print, lista a tela, toca, desliza, rola, digita, aperta teclas, abre e para apps, instala APK, lê o logcat e roda comandos no shell do aparelho. `amot device DEV-1 avds` lista os emuladores do computador e `use NOME` escolhe um (abrindo-o). A skill `amot-device` explica o uso, inclusive para jogos (print + coordenadas).
+- Precisa do Android SDK (`adb` e `emulator`).
+
+### Telas
+- **O card "Choose an Enterprise" não cresce mais sozinho:** ele ganhava cerca de meio pixel por quadro; agora tem largura fixa.
+
+### Card Web
+- **Os terminais agora operam a página:** `amot web WEB-1 click`, `hover`, `type`, `press`, `select`, `eval`, `back` e `forward`, além do que já vistoriava (print, texto, console). O alvo é um seletor CSS ou `text=Entrar`. A skill `amot-web` explica o uso.
+- Atenção: funciona em qualquer página aberta no card, inclusive sites em que você está logado. O agente só deve operar o que você pediu.
+
+### Atenção
+- Os instaladores do Windows ainda **não têm assinatura de código**, então o Windows pode mostrar "Editor desconhecido" ao baixar e instalar pelo navegador. A atualização pelo botão do app não mostra esse aviso.
+- Quem está na 0.1.3 ou mais nova chega aqui com **Atualizar e reiniciar**.
+
 ## 0.1.10 — 23 de dezembro de 2026
 
 ### Terminais
