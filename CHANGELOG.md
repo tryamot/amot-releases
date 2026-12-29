@@ -1,5 +1,37 @@
 # Novidades do Amot
 
+## 0.2.1 — 29 de dezembro de 2026
+
+### Atenção antes de atualizar
+- **Agora é preciso entrar com a conta do Amot** (criada em www.amot.tech) para usar o app. Sem internet, o app abre em modo local.
+- **Esta versão e a 0.2.0 não entram nos Worlds uma da outra:** atualize todos os computadores que trabalham juntos.
+
+### Conta do Amot e Pro
+- **Entrar pelo site do Amot:** o app abre o navegador em www.amot.tech, que pergunta se "o app Amot gostaria de se conectar à sua conta Amot" e diz para que a conta será usada. Depois de **Autorizar**, clique em **Abrir o Amot** e o app entra sozinho, ou copie o código de 8 letras e digite no app. Criar conta e trocar a senha ficam no site; o app não guarda mais senha.
+- **Telas novas de entrar, de escolher a Enterprise e de ativar a chave:** tudo centralizado, com botões largos; a lista de Enterprises mostra quantos Worlds cada uma tem e rola quando é longa; a chave do Pro se escreve sozinha no formato `AMOT-XXXX-XXXX-XXXX`. Só aparece uma janela por vez.
+- **O que exige o Pro tem uma estrelinha dourada:** fica cinza e, ao clicar, mostra o que o Pro oferece, com **Ver planos** (www.amot.tech/pricing) e **Já tenho uma chave**. Quem não é assinante vê esse anúncio uma vez ao abrir o app.
+- **Sem internet, modo local:** seus Worlds, contextos, Web e app locais continuam; o aviso "Modo local — sem conexão com o Amot" aparece no topo e o multiplayer espera a conexão voltar.
+- **Multiplayer é Pro:** hospedar um World na rede, convidar, entrar no World de outra pessoa e os comandos `amot invite create` e `amot world join` pedem o Pro neste computador. No menu da conta: a situação do Pro, **Ativar chave** (`AMOT-XXXX-XXXX-XXXX`) e **Gerenciar conta** (aparelhos conectados, até 3).
+- **O anfitrião confere quem entra:** cada convidado mostra a licença do próprio aparelho; sem ela, ou vencida, a entrada é recusada e o convite continua valendo. A licença se renova sozinha antes de vencer.
+
+### Skills dos agentes
+- **As skills se atualizam sozinhas, sem esperar uma versão nova do Amot:** quando há skills mais novas no repositório público `tryamot/amot-skills` (ou o Amot trouxe skills mais novas que as do seu Claude Code, Codex ou OpenCode), a barra lateral mostra **Skills desatualizadas** com o botão **Baixar e atualizar skills**. Só são atualizados os agentes que já tinham skills do Amot.
+- **Só entra o que o Amot assinou:** o app confere a assinatura de `skills.json` e cada arquivo (nome da pasta, só `.md`, tamanho) antes de usar. Skills que pedem um Amot mais novo que o seu são ignoradas.
+- A aba Skills das preferências mostra a versão das skills em uso.
+
+### Conta e instalação
+- **O nome com acento aparece certo:** depois do login, "Otávio" não vira mais "OtÃ¡vio" (os caracteres especiais do formulário eram lidos byte a byte).
+- **O desinstalador apaga o que o app guardava em `%LOCALAPPDATA%\Amot`:** prints dos cards Web e Device, atualizações baixadas e a escolha de aparelho de cada card Device (além do decodificador). Seus Worlds e a conta ficam.
+
+### Arquivos
+- **Textos do Windows abrem certos:** arquivos salvos como "ANSI" (Bloco de Notas, CSV do Excel, `.txt` antigos) apareciam cortados no primeiro acento, como "binário" ou com `�`; agora o Amot lê o acento, o euro e as aspas. Arquivos em UTF-16 (os que o PowerShell 5 grava com `>`) também abrem como texto.
+
+### Terminais
+- **Os acentos do `amot` aparecem certos no terminal do Windows:** o console do Windows lia a saída do `amot` com a página de códigos dele (850 ou 1252) e mostrava `Ã§`, `Ã£`... no lugar de `ç`, `ã`. O `amot` agora pede UTF-8 enquanto roda e devolve a página de códigos antiga ao terminar.
+
+### Card Device
+- **`amot device … install` espera o tempo que o aparelho precisar** (até 10 minutos), em vez de desistir em 17 segundos: um jogo tem centenas de megabytes.
+
 ## 0.2.0 — 28 de dezembro de 2026
 
 ### Card Device: celulares e jogos mobile
