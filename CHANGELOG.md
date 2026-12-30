@@ -1,5 +1,21 @@
 # Novidades do Amot
 
+## 0.2.3 — 30 de dezembro de 2026
+
+### Mascote
+- **O mascote agora é animado** em todo o app: acena na tela de entrar, mostra uma barra enchendo enquanto o navegador confirma, voa de foguete na atualização obrigatória. Com "menos movimento" ligado no sistema, ele fica parado.
+- **Parabéns ao virar Pro:** depois de ativar a chave, uma janela agradece a assinatura e mostra até quando o Pro vale, com o mascote de coroa. O anúncio do Pro também usa o mascote de coroa.
+- **O mascote mostra o que está acontecendo:** fica triste quando o login falha e aparece no aviso de atualização da barra lateral (foguete quando há versão nova, carregando enquanto baixa, nervoso quando um World no ar impede a atualização).
+
+### Correções
+- **Acentos trocados por símbolos:** a saída de comandos do Windows (cmd e PowerShell) e arquivos salvos em ANSI ou UTF-16 mostravam "�" no lugar de letras como "ç" e "ã". Agora aparecem certos no terminal, no World de outra pessoa e na CLI. Pastas de Worlds novos mantêm os acentos do nome ("Ação" não vira mais "A__o").
+- **Anúncio do Pro com a tela só escura:** depois de fechar o anúncio clicando fora dele, o próximo clique num botão bloqueado escurecia a tela e o cartão do anúncio ficava escondido atrás do escuro. Agora o fundo e o cartão são uma janela só.
+
+### Enterprises e Worlds
+- **Trocar de Enterprise:** o menu da conta ganhou "Trocar de Enterprise", e o nome da Enterprise embaixo do título da tela inicial também abre a lista. Nela você escolhe outra Enterprise ou cria uma nova; o World aberto e as abas da Enterprise anterior são fechados.
+- **Campos de criação vazios, com exemplo apagado:** o nome da Enterprise, o nome e a descrição do World não vêm mais com "My Enterprise", "My World" e "A local World for Humans and SIs" escritos (era preciso apagar antes de digitar); mostram um exemplo em cinza que some ao digitar. "New World" abre o formulário limpo, sem o nome do World anterior.
+- **Pasta do projeto do World:** ao criar um World dá para escolher a pasta ou o repositório do projeto (opcional). Os terminais novos desse World já abrem com ela escolhida (o botão de pasta continua trocando), e os terminais antigos sem pasta passam a abrir nela em vez da pasta interna do World. A pasta fica só neste computador.
+
 ## 0.2.2 — 29 de dezembro de 2026
 
 ### Atualizações
