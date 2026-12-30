@@ -1,5 +1,14 @@
 # Novidades do Amot
 
+## 0.2.2 — 29 de dezembro de 2026
+
+### Atualizações
+- **Versão nova agora é obrigatória:** quando sai uma versão mais nova do Amot, uma janela no centro da tela pede para atualizar, com **Atualizar e reiniciar** e **Ver o que mudou**. Ela não fecha (não tem X, e Esc ou um clique fora não a tiram) e fica na tela enquanto o Amot baixa e instala a versão nova; depois o Amot abre de novo sozinho. Sem internet, nada trava.
+- **O Amot procura versões novas assim que abre**, em qualquer tela (a de entrar inclusive), e de novo de 30 em 30 minutos. Antes a primeira procura só acontecia na tela inicial.
+
+### Conta no site
+- **Plataforma da conta em www.amot.tech/conta:** visão geral, plano, aparelhos, segurança (trocar a senha e encerrar sessões em outros navegadores), perfil e avisos, com um sininho para avisos de segurança (um computador novo entrou na sua conta, a senha mudou) e novidades do Amot.
+
 ## 0.2.1 — 29 de dezembro de 2026
 
 ### Atenção antes de atualizar
